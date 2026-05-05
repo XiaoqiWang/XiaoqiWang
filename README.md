@@ -8,18 +8,37 @@
 <li> My athletic passions encompass <strong>🏀</strong>, <strong>🏸</strong>, and <strong>🏃</strong>.
 </ul>
 
-## 💬Hit me up at [![Mail](https://img.shields.io/badge/email-wangxq79@mail2.sysu.edu.cn-darkgreen?logo=Gmail&logoColor=darkgreen&labelColor=black)](mailto:wangxq79@mail2.sysu.edu.cn) [![Mail](https://img.shields.io/badge/gmail-xqwang0311@gmail.com-darkgreen?logo=Gmail&logoColor=darkgreen&labelColor=black)](mailto:xqwang0311@gmail.com)  <a href="https://scholar.google.com/citations?hl=en&user=tviPvyQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-darkgreen.svg?style=flat-square&labelColor=black&logo=Google-Scholar&logoColor=white" /></a> [![Linkedin Badge](https://img.shields.io/badge/xq--wang-darkgreen?style=flat-square&labelColor=black&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/xq-wang/)](https://www.linkedin.com/in/xq-wang/) [![Twitter Badge](https://img.shields.io/badge/-@Shawnkey_Wang-darkgreen?style=flat-square&labelColor=black&logo=twitter&logoColor=white&link=https://twitter.com/Shawnkey_Wang)](https://twitter.com/Shawnkey_Wang) <a href="https://weibo.com/u/2834862300"><img src="https://img.shields.io/badge/微博-be_achild-ff5722.svg?colorA=black&colorB=darkgreen" /></a> 
+## 💬Hit me up at [![Mail](https://img.shields.io/badge/email-wangxq79@mail2.sysu.edu.cn-darkgreen?logo=Gmail&logoColor=darkgreen&labelColor=black)](mailto:wangxq79@mail2.sysu.edu.cn) [![Mail](https://img.shields.io/badge/gmail-xqwang0311@gmail.com-darkgreen?logo=Gmail&logoColor=darkgreen&labelColor=black)](mailto:xqwang0311@gmail.com)  <a href="https://scholar.google.com/citations?hl=en&user=tviPvyQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-darkgreen.svg?style=flat-square&labelColor=black&logo=Google-Scholar&logoColor=white" /></a> [![Linkedin Badge](https://img.shields.io/badge/xq--wang-darkgreen?style=flat-square&labelColor=black&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/xq-wang/)](https://www.linkedin.com/in/xq-wang/) [![Twitter Badge](https://img.shields.io/badge/-@Shawnkey_Wang-darkgreen?style=flat-square&labelColor=black&logo=twitter&logoColor=white&link=https://twitter.com/Shawnkey_Wang)](https://twitter.com/Shawnkey_Wang)
 
-<h2><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Languages and <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWJuaTNlcDR6cmIzano1Znd2amUyMXptZzVzbHVmZ3lvM2ZxNmI0YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MecSv0s6Z3mdBWrYtY/giphy.gif" width="25"> Tools: <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="30" height="30"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="30" height="30"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="30" height="30"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="30" height="30"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="30" height="30"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="30" height="30"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="30" height="30"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="30" height="30"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="30" height="30"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="30" height="30"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="30" height="30"/> </a>  </h2>
-<div align=center>
-    <a href="https://github.com/anuraghazra/github-readme-stats" title="Go to Source">
-      <img align="center" width=400 height=250 src="https://github-readme-stats.vercel.app/api?username=XiaoqiWang&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
-   <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img width=350 height=250 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XiaoqiWang&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&border_color=61dafb&hide_border=true" />
-    </a>
-  </div>
-<hr/>
-       
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=F7AA71&center=true&width=450&height=30&lines=Don't+bank+on+others'+victory.++;Forge+your+own+path%2C+make+history.)](https://git.io/typing-svg)  <img src="https://vbr.wocr.tk/badge?page_id=XiaoqiWang-badge-reloaded-visitors&lcolor=000&color=fff&style=for-the-badge&logo=Snapchat&logoColor=FFFC00" height="35" width="140" align="right"> <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDkwcnA4eXRnOGZxZDR6dXl4ZG1qMDRzOWF0amo0cGVtcnk5cnlrdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohs4oWkzyVeVgTwKQ/giphy.gif" height="35" width="35" align="right" > <a href="https://github.com/XiaoqiWang/XiaoqiWang/blob/main/buymeacoffee.jpg" target="_blank" rel="noreferrer nofollow">
-      <img src="https://cdn.buymeacoffee.com/buttons/default-black.png" alt="Buy Me A Coffee" height="35" width="140" align="right" > </a> 
+<h2>
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
+  Languages and 
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWJuaTNlcDR6cmIzano1Znd2amUyMXptZzVzbHVmZ3lvM2ZxNmI0YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MecSv0s6Z3mdBWrYtY/giphy.gif" width="25">
+  Tools:
+</h2>
+
+<div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="30"/></a>
+  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="30"/></a>
+  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="30"/></a>
+  <a href="https://www.mathworks.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="30"/></a>
+  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="30"/></a>
+  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="30"/></a>
+  <a href="https://pytorch.org/"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="30"/></a>
+  <a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="30"/></a>
+  <a href="https://seaborn.pydata.org/"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="30"/></a>
+  <a href="https://www.tensorflow.org"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="30"/></a>
+  <a href="https://unity.com/"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" width="30"/></a>
+</div>
+  <hr/>
+  
+<div align="center">
+  <img width="59%" src="https://streak-stats.demolab.com?user=XiaoqiWang&theme=dark&hide_border=true" />
+  <img width="39.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=XiaoqiWang&theme=github_dark" />
+</div>
+
+  <hr/>
+  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=F7AA71&center=true&width=450&height=30&lines=Don't+bank+on+others'+victory.++;Forge+your+own+path%2C+make+history.)](https://git.io/typing-svg)  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDkwcnA4eXRnOGZxZDR6dXl4ZG1qMDRzOWF0amo0cGVtcnk5cnlrdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohs4oWkzyVeVgTwKQ/giphy.gif" height="40" width="50" align="right" > <a href="https://github.com/XiaoqiWang/XiaoqiWang/blob/main/buymeacoffee.jpg" target="_blank" rel="noreferrer nofollow">
+<img src="https://cdn.buymeacoffee.com/buttons/default-black.png" alt="Buy Me A Coffee" height="40" width="140" align="right" > </a> 
 
